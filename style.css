@@ -417,3 +417,7 @@ body.text-only audio {
     object-fit: cover;
     object-position: center 20%; /* kecilkan nilai = gambar turun */
 }
+.profile-img {
+    display: block;
+    margin: 30px auto 0; /* 30px = jarak dari atas */
+}
