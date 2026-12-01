@@ -410,3 +410,10 @@ body.text-only audio {
         grid-template-columns: 1fr;
     }
 }
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 20%; /* kecilkan nilai = gambar turun */
+}
